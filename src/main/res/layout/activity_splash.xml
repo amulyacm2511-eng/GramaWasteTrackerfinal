@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/splash_gradient_bg"
+        tools:context=".ui.screen.SplashActivity">
+
+        <!-- Background decorative circle (top-right) -->
+        <View
+            android:id="@+id/viewCircle1"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="@drawable/circle_bg_light"
+            android:alpha="0.12"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="-60dp"
+            android:layout_marginEnd="-60dp" />
+
+        <!-- Background decorative circle (bottom-left) -->
+        <View
+            android:id="@+id/viewCircle2"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:background="@drawable/circle_bg_light"
+            android:alpha="0.08"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginBottom="-40dp"
+            android:layout_marginStart="-40dp" />
+
+        <!-- App Logo -->
+        <ImageView
+            android:id="@+id/ivAppLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_launcher_foreground"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitCenter"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/tvAppName"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintVertical_bias="0.38"
+            android:layout_marginBottom="20dp" />
+
+        <!-- App Name -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:letterSpacing="0.04"
+            android:visibility="visible"
+            app:layout_constraintTop_toBottomOf="@id/ivAppLogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/tvTagline"
+            android:layout_marginBottom="6dp"
+            tools:text="Grama Waste Tracker" />
+
+        <!-- Tagline (English) -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tagline"
+            android:textSize="14sp"
+            android:textColor="#DDFFFFFF"
+            android:letterSpacing="0.02"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvAppName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/tvKannadaSubtitle"
+            android:layout_marginBottom="4dp"
+            tools:text="Clean Village · Smart Tracking" />
+
+        <!-- Kannada Subtitle -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvKannadaSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/kannada_subtitle"
+            android:textSize="16sp"
+            android:textColor="#CCFFFFFF"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvTagline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="2dp"
+            tools:text="ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್" />
+
+        <!-- Swachh Bharat Badge (bottom of screen) -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvSwachhBharat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/swachh_bharat"
+            android:textSize="11sp"
+            android:textColor="#AAFFFFFF"
+            android:letterSpacing="0.06"
+            android:textAllCaps="true"
+            android:gravity="center"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:background="@drawable/badge_rounded_outline"
+            app:layout_constraintBottom_toTopOf="@id/progressBarLoading"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="20dp"
+            tools:text="🇮🇳  Swachh Bharat Mission" />
+
+        <!-- Progress Bar (loading) -->
+        <ProgressBar
+            android:id="@+id/progressBarLoading"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="0dp"
+            android:layout_height="4dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginBottom="8dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/common_google_signin_btn_text_dark"
+            android:progressBackgroundTint="#33FFFFFF"
+            app:layout_constraintBottom_toTopOf="@id/tvLoading"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Loading Text -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvLoading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#BBFFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="28dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="ಲೋಡ್ ಆಗುತ್ತಿದೆ..." />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

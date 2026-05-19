@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "806057808236",
+    "firebase_url": "https://chatbotdemo-vwfgnj.firebaseio.com",
+    "project_id": "chatbotdemo-vwfgnj",
+    "storage_bucket": "chatbotdemo-vwfgnj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806057808236:android:0cf3c33fb42e00c6a0a349",
+        "android_client_info": {
+          "package_name": "com.gramawaste.tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "806057808236-vol5jmavvnr2q8p35rsmpu486a9suc0e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQhHdsJaiM6Gn9WdaSEH3iq-RMYC3KEPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "806057808236-ho3f7met6j57c6q5eus0f2880jiu5s39.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

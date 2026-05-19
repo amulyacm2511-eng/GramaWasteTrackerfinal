@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Grama Waste Tracke</string>
+    <string name="tagline">Clean Village · Smart Tracking</string>
+    <string name="kannada_subtitle">ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="swachh_bharat">🇮🇳  Swachh Bharat Mission</string>
+    <string name="loading_text">ಲೋಡ್ ಆಗುತ್ತಿದೆ...</string>
+</resources>
